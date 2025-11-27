@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="1webpage.css">
+    <title>Document</title>
+    <style>
+        /* 🔥 Glow animation */
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 5px goldenrod, 0 0 10px goldenrod, 0 0 20px goldenrod;
+            }
+
+            50% {
+                box-shadow: 0 0 10px #0d9488, 0 0 20px #0d9488, 0 0 40px #0d9488;
+            }
+        }
+
+        .glow {
+            animation: glow 1.5s ease-in-out infinite;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <header class=" fixed top-0 w-full ">
+        <div
+            class="navbar text-white flex   items-center bg-teal-900 h-20 w-auto shadow-lg shadow-indigo-500/50 p-4px ">
+
+            <div class="nav-log ml-5 hover:shadow-md hover:shadow-indigo-500/50 p-1px">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdl4udIzOSf-Q5mv-xyITRPlPHUId1nGqYjA&s"
+                    class="h-8 w-auto rounded   " alt="Gaura Real Estate">
+
+            </div>
+            <div class="flex items-center ml-2 mr-2 h-12 w-40 ">
+                <div class="text-white ">
+                    <p class="text-xl hover:shadow-md hover:shadow-indigo-500/50 p-1px">Gaura Real Estate</p>
+                </div>
+            </div>
+
+            <div
+                class=" flex h-14 w-2/5 ml-48 bg-slate-900 rounded-r-sm rounded-l-sm border-4 border-solid border-cyan-800 hover:border-4 hover:border-solid hover:border-pink-200">
+                <select class=" selected text-black rounded-l-sm bg-slate-200 border-none ">
+                    <option>All</option>
+                    <option>Buy</option>
+                    <option>Sell</option>
+                    <option>Rent</option>
+                </select>
+                <input placeholder=" Search here..." type="text" class="h-12  w-5/6 border-none text-gray-700">
+                <div
+                    class="bg-pink-200 text-black h-12 w-12 rounded-r-sm flex justify-center  items-center text-lg border-l-2 border-solid border-cyan-800 hover:border hover:border-solid hover:border-pink-200">
+                    <!-- bg-orange-200 hover:border-cyan-700 -->
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+
+            </div>
+            <div
+                class=" flex items-center bg-white text-black  h-10 w-52 ml-6 rounded border-2 border-solid border-cyan-800 hover:border-4 hover:border-solid hover:border-cyan-700">
+                <div class="post-content flex justify-center items-center ml-2 ">
+                    <a href="#"><b>Post Your Property</b></a>
+                    <span
+                        class="  glow inline-flex items-center justify-center h-4 w-8  ml-2 rounded-sm bg-green-50  text-[9px]  text-white bg-teal-900">New</span>
+                </div>
+            </div>
+            <div class="flex justify-center items-center h-10 w-12 text-[30px] mr-0 ml-2">
+                <label
+                    class="rounded-full  border-2 border-solid border-cyan-800 hover:border-4 hover:border-solid hover:border-cyan-700">
+
+                    <i class="fa-solid fa-circle-user  glow rounded-full"></i>
+
+                </label>
+            </div>
+
+            <div class="flex  justify-center items-center h-10 w-32 bg-teal-800 m-2 rounded-sm hover:bg-teal-900">
+                <details class="relative ">
+                    <summary class="select-none text-lg ">Menu</summary>
+                    <div class="absolute bg-slate-200 border-2 border-solid border-cyan-800 w-[102px]">
+                        <a href="web_loginpage.html"
+                            class="block  px-4 py-2 text-slate-700 text-white bg-teal-700 border-b-2 border-solid border-slate-100/50 hover:bg-teal-900">Sign
+                            in/<br /> Sing up</a>
+                        <a href="#"
+                            class="block  px-4 py-2 text-slate-700 text-white bg-teal-700 border-b-2 border-solid border-slate-100/50 hover:text-white hover:bg-teal-900 ">Support</a>
+                        <a href="#"
+                            class="block  px-4 py-2 text-slate-700 text-white bg-teal-700 border-b-2 border-solid border-slate-100/50 hover:bg-teal-900">contact</a>
+                        <a href="#" class="block  px-4 py-2 text-slate-700 hover:text-white hover:bg-gray-800">log
+                            out</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+        <div>
+            <div
+                class="cont flex items-center justify-between h-8 w-auto bg-teal-600 text-white  shadow-lg shadow-indigo-500/50 p-2px">
+                <a href="#" class="hover:border-b-[1px] hover:border-solid hover:border-white">Contact us:</a>
+                <a href="#" class="hover:border-b-[1px] hover:border-solid hover:border-white"><i
+                        class="fa-solid fa-phone"></i>7805882687/8889293851</a>
+                <a href="mailto:atulgarg243@gmail.com" alt="E-Mail"
+                    class="hover:border-b-[1px] hover:border-solid hover:border-white"><i
+                        class="fa-solid fa-envelope"></i>atulgarg243@gmail.com</a>
+                <a href="https://www.youtube.com/@Gaurarealestate" alt="You-tube"
+                    class="hover:border-b-[1px] hover:border-solid hover:border-white"><i
+                        class="fa-brands fa-youtube"></i>Gaura Real
+                    Estate</a>
+                <a href="https://www.instagram.com/gaurarealestate/" alt="Instagram"
+                    class=" hover:border-b-[1px] hover:border-solid hover:border-white "><i
+                        class="fa-brands fa-square-instagram"></i>gaurarealestate</a>
+
+                <button
+                    class="btn h-6 w-28 mr-2 rounded-sm text-teal-600 bg-slate-100 hover:bg-teal-800 hover:text-white"><i
+                        class="fa-solid fa-phone"></i> Call Now! </button>
+            </div>
+        </div>
+
+
+    </header>
+    <!-- this only for covering backpart of navbar -->
+    <div class="back-div h-[114px] w-full"> div</div>
+
+    <!-- hero section -->
+
+    <div class="h-[250px] w-full bg-white flex flex-wrap   ">
+
+        <div class="h-[70px] w-full bg-slate-200 pl-4    ">
+
+            <p class="text-[26px] text-slate-800 font-bold "> <i class="fa-solid fa-hand-holding-heart"></i> Ready to
+                move projects</p>
+            <p class=" text-slate-700  pl-[40px]"> Where you can start living</p>
+        </div>
+
+        <div class="h-[255px] w-full bg-slate-100  flex justify-evenly items-center  rounded-b-2xl  shadow-md shadow-slate-400 ">
+
+
+            <div class="h-[220px] w-[170px] rounded-2xl  bg-white border-2 border-solid border-slate-400 shadow-teal-900 shadow-lg  hover:border-teal-800 ">
+                <div
+                    class=" h-[125px] w-[125px] bg-white flex justify-center items-center rounded-full mt-2 ml-6 border-2 border-solid border-sky-800 ">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRxDB2n_6NGShcgX-G_FzPYZo7ZZGaIn4ylg&s "
+                        alt="properties" class="rounded-full h-[115px] w-[115px] ">
+
+                </div>
+                <div class=" h-[75px] w-[165px] bg-white  ">
+                    <p class="font-bold pl-4 text-slate-900"> Drushika Paradise</p>
+                    <p class="text-slate-500 pl-6"> supper corridor</p>
+                    <p class="text-slate-800 pl-6 "> <b>Price:</b> 20L-90L</p>
+
+                </div>
+
+
+            </div>
+            <div class="h-[220px] w-[170px] rounded-2xl  bg-white border-2 border-solid border-slate-400 shadow-teal-800 shadow-lg  hover:border-teal-800 ">
+                <div
+                    class=" h-[125px] w-[125px] bg-white flex justify-center items-center rounded-full mt-2 ml-6 border-2 border-solid border-sky-800 ">
+                    <img src="data:image/jpeg;base64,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 "
+                        alt="properties" class="rounded-full h-[115px] w-[115px] ">
+
+                </div>
+                <div class=" h-[75px] w-[165px] bg-white  ">
+                    <p class="font-bold pl-4 text-slate-900 ml-4"> Grand Riyasat</p>
+                    <p class="text-slate-500 pl-6"> supper corridor</p>
+                    <p class="text-slate-800 pl-6 "> <b>Price:</b> 1.08Cr-10Cr</p>
+
+                </div>
+
+
+            </div>
+            <div class="h-[220px] w-[170px] rounded-2xl  bg-white border-2 border-solid border-slate-400 shadow-teal-800 shadow-lg hover:border-teal-800  ">
+                <div
+                    class=" h-[125px] w-[125px] bg-white flex justify-center items-center rounded-full mt-2 ml-6 border-2 border-solid border-sky-800 ">
+                    <img src="data:image/jpeg;base64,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 "
+                        alt="properties" class="rounded-full h-[115px] w-[115px] ">
+
+                </div>
+                <div class=" h-[75px] w-[165px] bg-white  ">
+                    <p class="font-bold pl-4 text-slate-900 ml-4"> Riyasat Mahal</p>
+                    <p class="text-slate-500 pl-6"> supper corridor</p>
+                    <p class="text-slate-800 pl-6 "> <b>Price:</b> 80L-1.5Cr</p>
+
+                </div>
+
+
+            </div>
+
+            <div class="h-[220px] w-[170px] rounded-2xl  bg-white border-2 border-solid border-slate-400 shadow-teal-800 shadow-lg  hover:border-teal-800 ">
+                <div
+                    class=" h-[125px] w-[125px] bg-white flex justify-center items-center rounded-full mt-2 ml-6 border-2 border-solid border-sky-800 ">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRxDB2n_6NGShcgX-G_FzPYZo7ZZGaIn4ylg&s "
+                        alt="properties" class="rounded-full h-[115px] w-[115px] ">
+
+                </div>
+                <div class=" h-[75px] w-[165px] bg-white  ">
+                    <p class="font-bold pl-4 text-slate-900"> Drushika Paradise</p>
+                    <p class="text-slate-500 pl-6"> supper corridor</p>
+                    <p class="text-slate-800 pl-6 "> <b>Price:</b> 20L-90L</p>
+
+                </div>
+
+
+            </div>
+
+            <div class="h-[220px] w-[170px] rounded-2xl  bg-white border-2 border-solid border-slate-400 shadow-teal-800 shadow-lg  hover:border-teal-800 ">
+                <div
+                    class=" h-[125px] w-[125px] bg-white flex justify-center items-center rounded-full mt-2 ml-6 border-2 border-solid border-sky-800 ">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt4k9axTJDdgqWm3TFUKE4fCvBvMvypcnl7Q&s"
+                        alt="properties" class="rounded-full h-[115px] w-[115px] ">
+
+                </div>
+                <div class=" h-[75px] w-[165px] bg-white  ">
+                    <p class="font-bold pl-4 text-slate-900 ml-4"> Treasure City</p>
+                    <p class="text-slate-500 pl-12"> Indore</p>
+                    <p class="text-slate-800 pl-6 "> <b>Price:</b> 50L-1Cr</p>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+    </div>
+    <!-- hero section over -->
+
+
+
+    <div class="h-[590px] w-full bg-slate-200 flex justify-center items-center  ">
+        <div
+            class="h-[470px] w-[330px] mt-8 ml-6 bg-teal-700  grid place-content-center rounded-xl border-2 border-solid border-slate-300">
+            <div class=" h-[430px] w-[300px]  bg-white rounded-xl border-2 border-solid border-white   ">
+                <div
+                    class="enq-nav h-[75px] w-[300] bg-teal-700 rounded-t-xl flex  items-center justify-evenly border-2 border-solid border-slate-200 ">
+                    <div class="h-[60px] w-[60px] mr-2 ">
+
+                        <img src="https://dynamic.realestateindia.com/agent_photo/3379600_53241-100x100.jpg"
+                            class="h-[60px] w-[60px] rounded   " alt="Gaura Real Estate">
+
+                    </div>
+                    <div>
+                        <h class=" text-white font-bold text-[20px] mr-8">Gaura Real Estate</h> <br />
+                        <p class="text-white text-[15px] "> <i class="fa-solid fa-share-from-square"></i> Send Enquiry
+                        </p>
+                    </div>
+
+                </div>
+                <div class="h-[300px] w-[300px ] bg-white ">
+                    <div class="h-[48px] w-full text-[16px] font-semibold bg-white pl-4 pt-4 ">
+                        <p>Connect with Advertiser</p>
+
+                    </div>
+                    <div>
+                        <form class="h-[55px] w-[282px]">
+                            <fieldset
+                                class=" hover:border-2 border-solid hover:border-teal-900 h-[50px] w-[282px] text-[12px] rounded-lg ml-2 border-2 border-solid border-slate-300">
+                                <legend>You want to :</legend>
+                                <div
+                                    class=" w-[160px] flex justify-between items-center ml-12 text-[13px] font-semibold">
+                                    <input type="radio" value="Sell" name="Preferrance" class="ml-4">Sell
+                                    <input type="radio" value="Buy" name="Preferrance">Buy
+                                    <input type="radio" value="Rent" name="Preferrance">Rent
+                                </div>
+                            </fieldset> <br><br>
+
+                        </form>
+                        <lable class="text-[14px] ml-[11px]">Enter Your Name :</lable>
+                        <input type="text" placeholder=" Enter your name.."
+                            class=" border-2 border-solid border-teal-600  hover:border-teal-800 bg-white h-[50px] w-[282px] text-[13px] rounded-lg ml-2 mb-6 border-2 border-solid border-slate-300">
+                        <lable class="text-[14px] ml-[11px]">Enter Mobile Number :</lable>
+                        <input type="contact number" placeholder=" Mobile Number.."
+                            class="border-2 border-solid border-teal-600  hover:border-teal-800 bg-white h-[50px] w-[282px] text-[13px] rounded-lg ml-2 border-2 border-solid border-slate-300">
+
+
+                    </div>
+                </div>
+                <hr>
+                <div class="grid place-content-center h-[50px] w-[300px]"><button
+                        class="btn bg-teal-800 hover:bg-teal-700 h-[40px] w-[180px] text-white rounded">Send
+                        Enquiry</button></div>
+            </div>
+
+
+        </div>
+        <div class=" h-[500px] w-[900px] bg-slate-200 mt-16 ml-8">
+
+
+
+            <div
+                class=" h-[240px] w-[860px] bg-white  rounded-2xl flex border-2 border-solid border-slate-200  hover:shadow-teal-800 shadow-xl shadow-slate-400 ">
+                <div class="rounded-xl rounded-2xl flex ">
+                    <img class="h-[225px] w-[280px] rounded-xl "
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaxx6GBDavoP_BadxKSUYDuOdHyzhMgj8ww&s"
+                        alt="Modern building architecture" />
+                </div>
+                <div
+                    class=" bg-white h-[225px] w-[580px] bg-white rounded-2xl border-r-2 border-solid border-slate-200 ">
+                    <p class="mt-2 ml-4 text-black font-bold">House: For Sell</p>
+                    <div class="text-sm font-bold tracking-wide hover:underline text-indigo-500 uppercase mt-1 ml-4 ">
+                        vijay nagar,indore
+                    </div>
+                    <a href="#" class="mt-1 ml-4 block text-sm font-bold font-medium text-black hover:underline">
+                        <b class="text-md">Spacious:</b> 5Bhk well developed
+                    </a>
+                    <p class=" text-slate-400 font-semibold mt-2 ml-4">
+
+                    <p class="mt-2 ml-4 text-black ">Area: 2000sqft<br />
+                        <b>Price: 1.83 Cr</b> <br />
+                        Residential fully furnished house for sale in prime location newly constructed .
+                    </p> <br />
+
+                    </p>
+                    <div class=" mb-4">
+
+                        <button class="btn bg-teal-800 hover:bg-teal-700 text-white rounded-md h-8 w-28 ml-[150px] ">
+                            book now</button>
+                        <button
+                            class="btn bg-white hover:bg-teal-700 hover:text-white text-teal-800 border-2 border-solid border-teal-800 rounded-md h-8 w-28 ">
+                            <b>contact us</b></button>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+
+
+            <div
+                class=" h-[240px] w-[860px] bg-white  rounded-2xl flex border-2 border-solid border-slate-200 hover:shadow-teal-800 shadow-xl shadow-slate-400  mt-4">
+                <div class="rounded-xl rounded-2xl flex ">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[225px] w-[280px] ">
+                </div>
+                <div
+                    class=" bg-white h-[225px] w-[580px] bg-white rounded-2xl border-r-2 border-solid border-slate-200 ">
+                    <p class="mt-2 ml-4 text-black font-bold">House: For Sell</p>
+                    <div class="text-sm font-bold tracking-wide hover:underline text-indigo-500 uppercase mt-1 ml-4 ">
+                        vijay nagar,indore
+                    </div>
+                    <a href="#" class="mt-1 ml-4 block text-sm font-bold font-medium text-black hover:underline">
+                        <b class="text-md">Spacious:</b> 5Bhk well developed
+                    </a>
+                    <p class=" text-slate-400 font-semibold mt-2 ml-4">
+
+                    <p class="mt-2 ml-4 text-black ">Area: 2000sqft<br />
+                        <b>Price: 1.83 Cr</b> <br />
+                        Residential fully furnished house for sale in prime location newly constructed .
+                    </p> <br />
+
+                    </p>
+                    <div class=" mb-4">
+
+                        <button class="btn bg-teal-800 hover:bg-teal-700 text-white rounded-md h-8 w-28 ml-[150px] ">
+                            book now</button>
+                        <button
+                            class="btn bg-white hover:bg-teal-700 hover:text-white text-teal-800 border-2 border-solid border-teal-800 rounded-md h-8 w-28 ">
+                            <b>contact us</b></button>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    <div class="h-[950px] w-full bg-slate-200 flex justify-evenly flex-wrap ">
+
+        <div
+            class="h-[420px] w-[380px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[350px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[40px] w-[130px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[40px] w-[130px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ======== -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+        <!-- ==== -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+        <!-- ====== -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ==== -->
+        <div
+            class="h-[420px] w-[380px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[350px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[40px] w-[130px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[40px] w-[130px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+        <!-- == -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- === -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- === -->
+
+        <!-- === -->
+        <div
+            class="h-[420px] w-[280px] bg-white rounded-xl grid place-content-center shadow-xl shadow-slate-400 hover:shadow-indigo-700">
+
+            <div class=" h-[400px] w-[250px] bg-white rounded-xl border-2 border-solid border-slate-200">
+
+                <div class="h-[150px] w-full bg-blue-800">
+                    <img src="https://www.shutterstock.com/image-illustration/luxury-beach-house-sea-view-260nw-2313357873.jpg"
+                        alt="property" class="h-[150px] w-full  ">
+                </div>
+
+                <div class="h-[195px] w-full bg-white pl-4">
+                    <p class="font-bold text-black text-[16px]">Villa: For Sell</p>
+                    <p class="font-bold text-indigo-500 text-[12px] tracking-wide mt-2">OMAXE CITY 1 </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class=" text-[14px]">spacious:</b>
+                        4Bhk, luxurious villa </p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">loation: </b>
+                        Mayakhedi,indore</p>
+                    <p class="font-bold text-black text-[12px] tracking-wide mt-2"><b class="text-[14px]">price: 2.5Cr |
+                            Area: 3000sqft </b> </p>
+                    <p class=" text-slate-800 text-sm ">Fully furnished residential house for sale in prime location
+                        newly constructed . </p>
+
+                </div>
+                <div class="h-[50px] w-full bg-white flex items-center justify-evenly">
+                    <button
+                        class="h-[30px] w-[110px] bg-teal-900 border-2 border-solid border-teal-900 text-white font-bold rounded-xl hover:bg-teal-700 ">Book
+                        Now</button>
+                    <button
+                        class="h-[30px] w-[110px] bg-white border-2 border-solid border-teal-900 text-teal-900 font-bold rounded-xl hover:bg-teal-900 hover:text-white">Contact
+                        Us</button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div
+            class="bg-teal-800 h-12 w-[800px] text-white border-2 border-double border-slate-800 hover:bg-teal-700 shadow-lg shadow-indigo-500/50 flex justify-center items-center ">
+
+            <a href="web_allproperties.html" class=" text-bold hover:underline "> See More properties</a>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <footer>
+
+    </footer>
+
+</body>
+
+</html>
